@@ -6,6 +6,9 @@ DReAMS: AI Passenger ("the app") is published by Inari Technologies, a brand of
 Vespa Mechatronic Systems Ltd ("we", "us"). This policy explains what the app
 accesses on your phone and what we do with it.
 
+**We do not collect any data from you, and we do not share any data with
+anyone.** Everything below runs and stays on your own phone.
+
 ## What the app accesses
 
 - **Location (including in the background).** Used to estimate your speed
@@ -18,12 +21,13 @@ accesses on your phone and what we do with it.
 
 ## What we don't do
 
-- We don't collect, receive, or store any of the above. All AI processing
-  runs entirely on your phone and does not contact external servers. There is
-  no account, no sign-up, and no server of ours that your data is sent to.
-- We don't use analytics, crash reporting, or advertising SDKs.
-- We don't sell or share data with third parties, because we don't have any
-  to share.
+- We do not collect, receive, or store any of the above, in any form. All AI
+  processing runs entirely on your phone and does not contact external
+  servers. There is no account, no sign-up, and no server of ours that your
+  data is sent to.
+- We do not use analytics, crash reporting, or advertising SDKs.
+- We do not share or sell any data to any third party, for any purpose,
+  because we never have it to share.
 
 ## Data on your device
 
