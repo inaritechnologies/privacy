@@ -1,8 +1,8 @@
-# Privacy Policy — DReAMS AI Passenger
+# Privacy Policy — DReAMS: AI Passenger
 
 **Last updated: 26 November 2026**
 
-DReAMS AI Passenger ("the app") is published by Inari Technologies, a brand of
+DReAMS: AI Passenger ("the app") is published by Inari Technologies, a brand of
 Vespa Mechatronic Systems Ltd ("we", "us"). This policy explains what the app
 accesses on your phone and what we do with it.
 
